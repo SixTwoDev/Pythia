@@ -10,7 +10,7 @@ dependencies = [
     "slack-bolt>=1.21",
     "pydantic-settings>=2.6",
     "pydantic-ai-slim[mcp,openai]>=1.93.0",
-    "aiohttp>=3.13.5",
+    "aiohttp>=3.14.0",
     "pillow>=12.2.0",
 ]
 
